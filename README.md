@@ -1,4 +1,14 @@
-# Muted words
+# twitter/x muted words starter pack
+
+5 years ago i decided to remove every negative post from my feed. as part of this, every time i identified a word or phrase that was repeatedly associated with negative posts on my feed, i muted it.
+
+if you're a heavy twitter user and your feed is regularly showing you irrelevant, negative, and/or anxiety-inducing posts, you don't have to live like this. just mute these 200 words forever.
+
+unfortunately 200 is the maximum number of words twitter allows you to mute, so if you want to add something to this list you will have to remove something else.
+
+this list definitely way over-corrects and will catch many completely innocent tweets. but it remains the case that every word in this list was associated with tweets that regularly made me feel bad, so the tradeoff is worth it. from my experience using these words for 5 years, every tweet i missed because of one of them is out of sight & out of mind; i don't miss them, and my feed is just as rich as my friends' feeds, just without all the random negativity.
+
+---
 
 - ukraine
 - world war 3
